@@ -63,6 +63,11 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
   - Instalações do SIMP
   - Postos
   - Revendas GLP
+- [Antecedentes Criminais](Antecedentes-Criminais)
+  - Polícia Federal / Emitir
+  - Polícia Federal / Validar
+  - MG
+  - SP
 - [BCB](Bcb)
   - Cotações
   - Valores a Receber

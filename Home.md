@@ -97,3 +97,31 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
   - Processo
 - [Cadastur](Cadastur)
   - Prestadores
+- [MPF](Mpf)
+  - Amazônia Protege
+  - Certidão Negativa
+  - Processos
+- [TCU](Tcu)
+  - Certidão Negativa de Inabilitado ou Inidôneo
+  - Certidão Negativa de Processos
+  - Consulta Consolidada de Pessoa Jurídica (APF)
+  - Inabilitados
+  - Relação de Inidôneos
+- [CGU](Cgu)
+  - Certidão Negativa Correcional — Entes Privados
+  - Certidão Negativa Correcional — Agentes Públicos
+- [Correios](Correios)
+  - CEP
+  - Completa CEP
+  - Rastreamento
+  - Restrições de Entrega
+- [INPI](Inpi)
+  - Marcas
+  - Processo de Registro de Marca (Completa)
+  - Processo de Registro de Marca (Resumida)
+  - Marcas por CPF/CNPJ
+  - Patentes
+- [ONU](Onu)
+  - Sanções
+- [ICIJ](Icij)
+  - Offshore Leaks

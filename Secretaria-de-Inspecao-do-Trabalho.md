@@ -14,3 +14,20 @@ client.sit
     console.log(error);
   });
 ```
+
+#### CAEPI
+
+Consulta de Certificado de Aprovação de Equipamento de Proteção Individual (CAEPI) da Secretaria de Inspeção do Trabalho (SIT). Pode ser usada para verificar a validade de certificados de equipamentos de proteção individual.
+
+```typescript
+client.sit
+  .caepi({
+    ca: '00000',
+  })
+  .then(response => {
+    console.log(response);
+  })
+  .catch(error => {
+    console.log(error);
+  });
+```

@@ -6,7 +6,26 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
 
 - [Receita Federal](Receita-Federal)
   - Busca de empresas por CNPJ
-  - PGFN (CND Federal)
+  - Busca de pessoa física por CPF
+  - Agenda Tributária
+  - Cafir
+  - Comprovante de Pagamento
+  - CTe
+  - IRPF
+  - Simples (Listagem de Períodos para Emissão de DAS)
+  - MEI
+  - NFE
+  - NFS-e (+ Notas Emitidas/Recebidas)
+  - NIRF
+  - PER/DCOMP
+  - PGFN (CND Federal, Segunda Via, Lista Segunda Via, Lista de Devedores, Nova)
+  - Radar (Habilitação Comércio Exterior)
+  - Sistema de Acréscimos Legais (SAL) / Dados Cadastrais
+  - SICALC / Gerar DARF
+  - SIMEI (Declaração Anual)
+  - Simei/Simples / MEI / Emissão de Guia de Parcelamento
+  - Simples Nacional (+ Emissão de DAS de MEI, DASN SIMEI)
+  - Situação Fiscal
 - [Tribunais](Tribunais)
   - Certidão negativa Cível e Criminal no TRF4
   - Certidão negativa Cível e Criminal no TRF1
@@ -21,7 +40,19 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
   - Servidor Público
   - Cadastro de Expulsões da Administração Federal (CEAF)
   - Cadastro de Empresas Inidôneas e Suspensas (CEIS)
+  - Cadastro Nacional de Empresas Punidas (CNEP)
+  - Busca
+  - Auxílio Emergencial
+  - Bolsa Família
+  - Benefício de Prestação Continuada (BPC)
+  - Convênios e Acordos
+  - Acordos de Leniência
+  - Programa de Erradicação do Trabalho Infantil (PETI)
+  - Repasse de Verba
+  - Garantia-Safra
+  - Seguro Defeso
 - [Secretaria de Inspeção do Trabalho](Secretaria-de-Inspecao-do-Trabalho)
   - Trabalho Escravo
+  - CAEPI
 - [OFAC](OFAC)
   - Sanções

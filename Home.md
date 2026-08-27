@@ -58,6 +58,11 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
   - Sanções
 - [Anatel](Anatel)
   - Celular Legal
+- [ANP](Anp)
+  - Base de Distribuição
+  - Instalações do SIMP
+  - Postos
+  - Revendas GLP
 - [BCB](Bcb)
   - Cotações
   - Valores a Receber

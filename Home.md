@@ -56,3 +56,18 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
   - CAEPI
 - [OFAC](OFAC)
   - Sanções
+- [Anatel](Anatel)
+  - Celular Legal
+- [BCB](Bcb)
+  - Cotações
+  - Valores a Receber
+- [CVM](Cvm)
+  - Participante
+  - Processos Administrativos Sancionadores
+  - Processos Sancionadores Julgados
+- [ANVISA](Anvisa)
+  - Bulário Eletrônico
+  - Funcionamento de Empresa Nacional
+  - Processo
+- [Cadastur](Cadastur)
+  - Prestadores

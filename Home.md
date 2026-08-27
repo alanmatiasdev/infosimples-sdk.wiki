@@ -81,6 +81,12 @@ Documentação de uso por endpoint do [`infosimples-sdk`](https://github.com/ala
 - [BCB](Bcb)
   - Cotações
   - Valores a Receber
+- [CNJ](Cnj)
+  - Improbidade Administrativa e Inelegibilidade
+  - Mandados de Prisão
+  - Serventias Extrajudiciais (Detalhes)
+  - Serventias Extrajudiciais (Lista)
+  - SEEU / Processos
 - [CVM](Cvm)
   - Participante
   - Processos Administrativos Sancionadores
